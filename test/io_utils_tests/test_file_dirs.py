@@ -17,7 +17,7 @@ class Test(TestCase):
 
     def test_delete_recursively(self):
         test_work = get_test_work_dir(__file__)
-        assert os.path.basename(test_work) == 'test_work'
+        assert str(os.path.basename(test_work)) == 'test_work'
         test_work = os.path.join(test_work, 'test_delete')
         if os.path.exists(test_work):
             delete_files_and_dirs_recursively(test_work)
